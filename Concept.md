@@ -1,5 +1,3 @@
-## <samp> Tech track concept </samp>
-
 ## <mark><samp> Gekozen API </samp></mark>
 
 Ik heb gekozen voor de NS API, specifiek de reisinformatie API. Hieruit kun je allerlei data halen zoals:
