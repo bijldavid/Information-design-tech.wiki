@@ -1,4 +1,4 @@
-[← Terug naar wekelijkse progressie](Wekelijkse progressie)
+[← Terug naar wekelijkse progressie](wekelijkse-progressie)
 
 ## <mark><samp> Gekozen API </samp></mark>
 
@@ -33,7 +33,7 @@ Hoe betrouwbaar zijn geplande vertrek- en aankomsttijden?
 <br>
 <br>
 
-## <mark><samp> Onderzoeksvraag </samp></mark>
+## <mark><samp> D3 visualisatie </samp></mark>
 D3 biedt veel mogelijkheden voor interessante visualisaties. Als ik alvast probeer voor te stellen wat voor resultaat er uit mijn onderzoeksvraag komt, dan zou dat bijvoorbeeld een percentage van het geheel kunnen zijn (bijv. hoeveel treinen waren op tijd). Maar de NS API geeft heel veel data, dus er is ook ruimte voor bijvoorbeeld:
 <ul>
 <li>Bar chart: om vertraging per dag of vertraging per uur te tonen.</li>
