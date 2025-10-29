@@ -23,7 +23,7 @@ Deze week hebben we voorbeeldwerk van Bink te zien gekregen. Dit gaf veel inzich
 
 Verder heb ik nagedacht over mijn concept. Uit mijn brainstormsessie kwamen de volgende ideeën:
 
-#### Idee 1
+#### Ideeen
 <ul>
     <li>
         <strong>CityBikes API</strong> <br>
