@@ -17,7 +17,20 @@ Deze week was even inkomen op het gebied van javascript, we hebben geoefend met 
 
 ## Week 2
 **<sub><sup>27 oct t/m 31 oct</sup></sub>** <br>
-Deze week hebben we het voorbeeld werk van Bink tentoon gesteld gekregen, dit gaf veel inzicht over waar we naartoe werken en hoe dat er ongeveer uit gaat komen te zien. Ook gaf Laura een uitleg over documentatie. Verder heb ik nagedacht over mijn concept. Het concept wordt het volgende:
+
+Deze week hebben we het voorbeeld werk van Bink tentoon gesteld gekregen, dit gaf veel inzicht over waar we naartoe werken en hoe dat er ongeveer uit gaat komen te zien. Ook gaf Laura een uitleg over documentatie. 
+
+Verder heb ik nagedacht over mijn concept. Uit mijn brainstorm sessie kwamen de volgende ideeen:
+<ul>
+<li>
+**CityBikes API** <br>
+Onderzoeksvraag: *Hoe verandert het gebruik van deelfietsen gedurende de dag in een stad?* <br>
+d3 visualisatie:
+- Interactieve kaart (met d3.geo)
+- barchart / linechart
+- Timeline
+</li>
+</ul>
 
 ...
 
