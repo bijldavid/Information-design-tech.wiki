@@ -35,7 +35,7 @@ Deze week hebben we voorbeeldwerk van Bink te zien gekregen. Dit gaf veel inzich
 
 Verder heb ik nagedacht over mijn concept. Uit mijn brainstormsessie kwamen de volgende ideeën:
 
-#### Idee 1
+#### Ideeen
 <ul>
     <li>
         <strong>CityBikes API</strong> <br>
@@ -68,6 +68,7 @@ Verder heb ik nagedacht over mijn concept. Uit mijn brainstormsessie kwamen de v
     </li>
 </ul>
 
+#### Concept
 Uit deze selectie heb ik gekozen voor optie 3: de NS API. <br>
 
 Uitwerking: Het plan is om uit de API de geplande vertrektijden te vergelijken met de daadwerkelijke aankomsttijden. Als de tijden overeenkomen, is er geen vertraging. Als er een verschil is, betekent dat dat er vertraging was. Ik focus me op de trein die ik elke ochtend neem: Hoorn → Amsterdam Centraal (Enkhuizen → Heerlen).
