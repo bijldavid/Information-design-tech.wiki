@@ -1,4 +1,4 @@
-[← Wekelijkse progressie] (Wekelijkse progressie)
+[← Terug naar wekelijkse progressie](Wekelijkse progressie)
 
 ## <mark><samp> Gekozen API </samp></mark>
 
