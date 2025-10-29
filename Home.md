@@ -1,7 +1,7 @@
 ## <mark><samp> Week 1 **<sub><sup>:: Even inkomen</sup></sub>** </samp></mark>
 **<sub><sup>13 okt t/m 17 okt</sup></sub>** <br>
 
-Deze week was even inkomen op het gebied van JavaScript. We hebben geoefend met verschillende basisconcepten en daarna zijn we bezig geweest met de array-methodes: *filter*, *map* en *reduce*.
+Deze week was even inkomen op het gebied van JavaScript. We hebben geoefend met verschillende basisconcepten en daarna zijn we bezig geweest met de array-methodes: <code>filter</code>, <code>map</code> en <code>reduce</code>.
 
 <br>
 
