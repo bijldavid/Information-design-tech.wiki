@@ -26,9 +26,11 @@ Verder heb ik nagedacht over mijn concept. Uit mijn brainstorm sessie kwamen de 
 **CityBikes API** <br>
 Onderzoeksvraag: *Hoe verandert het gebruik van deelfietsen gedurende de dag in een stad?* <br>
 d3 visualisatie:
-- Interactieve kaart (met d3.geo)
-- barchart / linechart
-- Timeline
+<ul>
+<li>Interactieve kaart (met d3.geo)</li>
+<li>barchart / linechart</li>
+<li>Timeline</li>
+</ul>
 </li>
 </ul>
 
