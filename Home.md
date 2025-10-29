@@ -23,7 +23,7 @@ Deze week hebben we het voorbeeld werk van Bink tentoon gesteld gekregen, dit ga
 Verder heb ik nagedacht over mijn concept. Uit mijn brainstorm sessie kwamen de volgende ideeen:
 <ul>
 <li>
-**CityBikes API** <br>
+<strong>CityBikes</strong> API <br>
 Onderzoeksvraag: *Hoe verandert het gebruik van deelfietsen gedurende de dag in een stad?* <br>
 d3 visualisatie:
 <ul>
