@@ -20,7 +20,7 @@ let southAsianMaxLifeExpectancy = southAsianCountries.reduce((highest, current) 
 
 ---
 
-## <mark><samp> Herfst vakantie :: **<sub><sup>:: Vrij</sup></sub>** </samp></mark>
+## <mark><samp> Herfst vakantie **<sub><sup>:: Vrij</sup></sub>** </samp></mark>
 **<sub><sup>20 okt t/m 24 okt</sup></sub>** <br>
 
 <br>
