@@ -21,8 +21,8 @@ Deze week was even inkomen op het gebied van javascript, we hebben geoefend met 
 Deze week hebben we het voorbeeld werk van Bink tentoon gesteld gekregen, dit gaf veel inzicht over waar we naartoe werken en hoe dat er ongeveer uit gaat komen te zien. Ook gaf Laura een uitleg over documentatie. 
 
 Verder heb ik nagedacht over mijn concept. Uit mijn brainstorm sessie kwamen de volgende ideeen:
-### Idee 1
-<ul>
+ Idee 1
+> <ul>
 <li>
 <strong>CityBikes API</strong> <br>
 Onderzoeksvraag: <em>Hoe verandert het gebruik van deelfietsen gedurende de dag in een stad?</em> <br>
