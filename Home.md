@@ -4,7 +4,7 @@
 Deze week was even inkomen op het gebied van javascript, we hebben geoefend met .... Daarna zijn we bezig geweest met de array methodes filter, map & reduce.
 
 <br>
-<br>
+
 ---
 
 ## herfstreces
@@ -12,7 +12,7 @@ Deze week was even inkomen op het gebied van javascript, we hebben geoefend met 
 *vrij*
 
 <br>
-<br>
+
 ---
 
 ## Week 2
@@ -22,7 +22,7 @@ Deze week hebben we het voorbeeld werk van Bink tentoon gesteld gekregen, dit ga
 ...
 
 <br>
-<br>
+
 ---
 
 ## Week 3
