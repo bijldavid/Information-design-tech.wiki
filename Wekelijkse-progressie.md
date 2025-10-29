@@ -1,5 +1,3 @@
-[← Wekelijkse progressie] (Wekelijkse progressie)
-
 ## <mark><samp> Week 1 **<sub><sup>:: Even inkomen</sup></sub>** </samp></mark>
 **<sub><sup>13 okt t/m 17 okt</sup></sub>** <br>
 
