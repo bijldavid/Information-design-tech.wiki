@@ -1,20 +1,34 @@
-## <mark><samp> Week 1 **<sub><sup>:: Even inkomen</sup></sub>** </samp></mark>
+## <mark><samp> WEEK 1:: **<sub><sup>Even inkomen</sup></sub>** </samp></mark>
 **<sub><sup>13 okt t/m 17 okt</sup></sub>** <br>
 
-Deze week was even inkomen op het gebied van JavaScript. We hebben geoefend met verschillende basisconcepten en daarna zijn we bezig geweest met de array-methodes: <code>.filter</code>, <code>.map</code> en <code>.reduce</code>.
+Deze week was even inkomen op het gebied van JavaScript. We hebben geoefend met verschillende basisconcepten zoals wat objects ook al weer waren. Hiervoor hebben we oefen opdrachten gemaakt
+
+``` js
+// map
+let formattedCountries2 = countries.map(country => { ... })
+
+// filter
+southAsianCountries = formattedCountries.filter(formattedCountry => { ... })
+
+// reduce
+let southAsianMaxLifeExpectancy = southAsianCountries.reduce((highest, current) => { ... })
+
+```
+
+en daarna zijn we bezig geweest met de array-methodes: *filter*, *map* en *reduce*.
 
 <br>
 
 ---
 
-## <mark><samp> Herfst vakantie **<sub><sup>:: Vrij</sup></sub>** </samp></mark>
+## <mark><samp> HERFST VAKANTIE :: **<sub><sup>Vrij</sup></sub>** </samp></mark>
 **<sub><sup>20 okt t/m 24 okt</sup></sub>** <br>
 
 <br>
 
 ---
 
-## <mark><samp> Week 2 **<sub><sup>:: Concept selectie</sup></sub>** </samp></mark>
+## <mark><samp> WEEK 2 :: **<sub><sup>Concept selectie</sup></sub>** </samp></mark>
 **<sub><sup>27 okt t/m 31 okt</sup></sub>** <br>
 
 ### Progressie
@@ -71,5 +85,5 @@ Ik moet een script schrijven dat elk uur een API-call maakt en de resultaten ops
 
 ---
 
-## <mark><samp> Week 3 **<sub><sup>:: D3 progressie</sup></sub>** </samp></mark>
+## <mark><samp> WEEK 3 :: **<sub><sup>D3 progressie</sup></sub>** </samp></mark>
 **<sub><sup>... okt t/m ... okt</sup></sub>**
