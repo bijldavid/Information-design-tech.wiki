@@ -1,4 +1,4 @@
-## Week 1
+## <mark><samp> WEEK 1:: **<sub><sup>Even inkomen</sup></sub>** </samp></mark>
 **<sub><sup>13 okt t/m 17 okt</sup></sub>** <br>
 
 Deze week was even inkomen op het gebied van JavaScript. We hebben geoefend met verschillende basisconcepten en daarna zijn we bezig geweest met de array-methodes: *filter*, *map* en *reduce*.
@@ -7,15 +7,14 @@ Deze week was even inkomen op het gebied van JavaScript. We hebben geoefend met 
 
 ---
 
-## Herfstvakantie
+## <mark><samp> HERFST VAKANTIE :: **<sub><sup>Vrij</sup></sub>** </samp></mark>
 **<sub><sup>20 okt t/m 24 okt</sup></sub>** <br>
-*Vrij*
 
 <br>
 
 ---
 
-## Week 2
+## <mark><samp> WEEK 2 :: **<sub><sup>Concept selectie</sup></sub>** </samp></mark>
 **<sub><sup>27 okt t/m 31 okt</sup></sub>** <br>
 
 ### Progressie
@@ -23,7 +22,7 @@ Deze week hebben we voorbeeldwerk van Bink te zien gekregen. Dit gaf veel inzich
 
 Verder heb ik nagedacht over mijn concept. Uit mijn brainstormsessie kwamen de volgende ideeën:
 
-#### Ideeen
+#### Idee 1
 <ul>
     <li>
         <strong>CityBikes API</strong> <br>
@@ -56,7 +55,6 @@ Verder heb ik nagedacht over mijn concept. Uit mijn brainstormsessie kwamen de v
     </li>
 </ul>
 
-#### Concept
 Uit deze selectie heb ik gekozen voor optie 3: de NS API. <br>
 
 Uitwerking: Het plan is om uit de API de geplande vertrektijden te vergelijken met de daadwerkelijke aankomsttijden. Als de tijden overeenkomen, is er geen vertraging. Als er een verschil is, betekent dat dat er vertraging was. Ik focus me op de trein die ik elke ochtend neem: Hoorn → Amsterdam Centraal (Enkhuizen → Heerlen).
@@ -73,5 +71,5 @@ Ik moet een script schrijven dat elk uur een API-call maakt en de resultaten ops
 
 ---
 
-## Week 3
+## <mark><samp> WEEK 3 :: **<sub><sup>D3 progressie</sup></sub>** </samp></mark>
 **<sub><sup>... okt t/m ... okt</sup></sub>**
