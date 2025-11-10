@@ -80,4 +80,30 @@ Ik moet een script schrijven dat elk uur een API-call maakt en de resultaten ops
 ---
 
 ## <mark><samp> Week 3 **<sub><sup>:: D3 progressie</sup></sub>** </samp></mark>
-**<sub><sup>... okt t/m ... okt</sup></sub>**
+**<sub><sup>3 nov t/m 7 nov</sup></sub>**
+
+Deze week stond in het teken van D3 leren en begrijpen. Dit deden we in 3 stappen:
+
+<ol>
+    <li>
+        We begonnen met de basis principes van D3, namelijk: <br>
+        <code>d3.select("...")</code> <br>
+        <code>.selectAll("...")</code> <br>
+        <code>.data(...)</code> <br> 
+        <code>.join("...")</code> <br>
+        <code>.attr("...")</code>            
+    </li>
+    <li>
+        Nadat we de basis een beetje beheerde was het tijd om de scale functie te leren. Scales doen ..., hiervoor gebruik je <code>.domain</code> & <code>.range</code>
+    </li>
+    <li>
+        Tot slot zijn we donderdag bezig geweest met het leren van dynamisch filteren.
+    </li>
+</ol>
+
+Naast de D3 voortgang heb ik ook aardig wat vooruitgang geboekt op gebied van data filteren en klaarstomen voor de uiteindelijke d3 visualisatie. Ik heb veel geleerd over bijvoorbeeld de file structuur van sveltekit -> gebruik mapjes om de route te defineren en +server.js. Hoe je components gebruikt en het nut ervan! 
+
+Ik kan inmiddels de data opslaan in mijn eigen JSON bestanden en ik verwerk de data en bereken zo de uiteindelijke vertraging mits die aanwezig is. 
+
+## <mark><samp> Week 4 **<sub><sup>:: D3 progressie</sup></sub>** </samp></mark>
+**<sub><sup>10 nov t/m 14 nov</sup></sub>**
