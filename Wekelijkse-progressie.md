@@ -17,15 +17,13 @@ let southAsianMaxLifeExpectancy = southAsianCountries.reduce((highest, current) 
 ```
 
 <br>
-
----
+<br>
 
 ## <mark><samp> Herfst vakantie **<sub><sup>:: Vrij</sup></sub>** </samp></mark>
 **<sub><sup>20 okt t/m 24 okt</sup></sub>** <br>
 
 <br>
-
----
+<br>
 
 ## <mark><samp> Week 2 **<sub><sup>:: Concept selectie</sup></sub>** </samp></mark>
 **<sub><sup>27 okt t/m 31 okt</sup></sub>** <br>
@@ -79,8 +77,7 @@ Uitwerking: Het plan is om uit de API de geplande vertrektijden te vergelijken m
 Ik moet een script schrijven dat elk uur een API-call maakt en de resultaten opslaat in een JSON-bestand. Zo creëer ik als het ware mijn eigen dataset waarmee ik de vertraging over de afgelopen periode kan visualiseren met d3. Lees hier in meer detail over mijn concept: [Concept uitleg](Concept)
 
 <br>
-
----
+<br>
 
 ## <mark><samp> Week 3 **<sub><sup>:: D3 progressie</sup></sub>** </samp></mark>
 **<sub><sup>3 nov t/m 7 nov</sup></sub>**
@@ -194,8 +191,7 @@ De combinatie:
 kan in principe maar één keer voorkomen en dus kan ik er vanuit gaan dat de departure en arrival bij elkaar horen.
 
 <br>
-
----
+<br>
 
 ## <mark><samp> Week 4 **<sub><sup>:: D3 progressie</sup></sub>** </samp></mark>
 **<sub><sup>10 nov t/m 14 nov</sup></sub>**
