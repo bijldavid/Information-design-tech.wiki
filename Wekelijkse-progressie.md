@@ -30,7 +30,6 @@ let southAsianMaxLifeExpectancy = southAsianCountries.reduce((highest, current) 
 **<sub><sup>27 okt t/m 31 okt</sup></sub>** <br>
 
 ### <samp>Progressie</samp>
-<br>
 Deze week hebben we voorbeeldwerk van Bink te zien gekregen. Dit gaf veel inzicht in waar we naartoe werken en hoe het eindresultaat er ongeveer uit kan zien. Ook gaf Laura een uitleg over documentatie.
 
 Verder heb ik nagedacht over mijn concept. Uit mijn brainstormsessie kwamen de volgende ideeën:
@@ -70,8 +69,6 @@ Verder heb ik nagedacht over mijn concept. Uit mijn brainstormsessie kwamen de v
 <br>
 
 ### <samp>Concept</samp>
-<br>
-
 Uit deze selectie heb ik gekozen voor optie 3: de NS API. <br>
 
 Uitwerking: Het plan is om uit de API de geplande vertrektijden te vergelijken met de daadwerkelijke aankomsttijden. Als de tijden overeenkomen, is er geen vertraging. Als er een verschil is, betekent dat dat er vertraging was. Ik focus me op de trein die ik elke ochtend neem: Hoorn → Amsterdam Centraal (Enkhuizen → Heerlen).
@@ -85,7 +82,6 @@ Ik moet een script schrijven dat elk uur een API-call maakt en de resultaten ops
 **<sub><sup>3 nov t/m 7 nov</sup></sub>**
 
 ### <samp>Progressie</samp>
-<br>
 Deze week stond in het teken van D3 leren en begrijpen. Dit deden we in 3 stappen:
 
 <ol>
@@ -110,8 +106,6 @@ Naast de D3 voortgang heb ik ook aardig wat vooruitgang geboekt op gebied van da
 <br>
 
 ### <samp>Data verwerken & JSON opslag</samp>
-<br
-
 Ik kan inmiddels de data opslaan in mijn eigen JSON-bestanden en ik verwerk deze data om uiteindelijk de vertraging te berekenen (mits die aanwezig is).
 
 De flow die ik nu doorloop: ik maak vier verschillende API-calls →
@@ -197,12 +191,10 @@ kan in principe maar één keer voorkomen en dus kan ik er vanuit gaan dat de de
 <br>
 <br>
 
-## <mark><samp> Week 4 **<sub><sup>:: D3 progressie</sup></sub>** </samp></mark>
+## <mark><samp> Week 4 **<sub><sup>:: Svelte event handling & Bar chart</sup></sub>** </samp></mark>
 **<sub><sup>10 nov t/m 14 nov</sup></sub>**
 
 ### <samp>Progressie</samp>
-<br>
-
 In week 4 hebben we nagedacht over wat technisch onderzoek is en hoe wij dat gaan documenteren voor de eindbeoordeling. Daarnaast hebben we geoefend en uitleg gehad over JavaScript Date-objecten. Ik heb geleerd dat JavaScript sinds 1 januari 1970 is begonnen met het tellen van milliseconden. Hiermee kan je dus wereldwijd, ongeacht de verschillende datum­systemen die bestaan, toch een consistente tijdsweergave tonen. <br>
 
 Verder heb ik deze week gewerkt aan het implementeren van de daadwerkelijke D3-visualisatie. Ik ben begonnen met een simpele bar chart (wat eigenlijk helemaal niet simpel was). Deze is gekoppeld aan een aantal inputs die een event naar de parent sturen en op basis van dat event de D3-visualisatie dynamisch laten veranderen. <br>
@@ -210,15 +202,11 @@ Verder heb ik deze week gewerkt aan het implementeren van de daadwerkelijke D3-v
 <br>
 
 ### <samp>Svelte event routing<samp>
-<br>
-
 Om dit mooi werkend te krijgen moest ik eerst de features en structuur van Svelte een beetje ontdekken. Svelte geeft bepaalde handige features zoals `bind:value={variabeleNaam}`  en `on:change={functieNaam}`. Deze gebruik ik dan om events te dispatchen vanuit het kind-component naar de parent. De parent ontvangt deze met een `on:eventNaam={functieNaam}` en update dan de logica. De vernieuwde logica kan vervolgens vanuit de parent weer worden doorgestuurd naar alle andere kinderen als props. Dit is in een vogelvlucht hoe ik te werk ben gegaan met mijn componenten en event routing binnen Svelte.
 
 <br>
 
 ### <samp>D3 Bar chart</samp>
-<br>
-
 Aan de D3-zijde van het verhaal moest ik ook flink sleutelen. Gelukkig kon ik de oefeningen van de les gebruiken om in ieder geval de basis van D3 te bouwen, maar al snel bleek dat een bar chart met een tijdlijn veel minder gemeen heeft dan een bubble chart over taxi’s en passengers.  
 Mijn bar chart gebruikt bijvoorbeeld een `.timeScale()` als x-scale in plaats van een `.scalePoint()`.
 
@@ -242,12 +230,10 @@ Wanneer de SVG resized is, staat `shouldAnimate` op `false` en wordt de transiti
 <br>
 <br>
 
-## <mark><samp> Week 5 **<sub><sup>:: D3 progressie</sup></sub>** </samp></mark>
+## <mark><samp> Week 5 **<sub><sup>:: Technisch onderzoek & Pie chart</sup></sub>** </samp></mark>
 **<sub><sup>17 nov t/m 21 nov</sup></sub>**
 
 ### <samp>User tests & code review</samp>
-<br>
-
 We naderen nu het einde! Deze week hebben we user tests uitgevoerd en waaruit we onderling elkaar wat feedback gaven:
 
 | User test 1 ||
@@ -283,19 +269,15 @@ Op de woensdag hebben wij code reviews uitgevoerd. Een medestudent bepaalde aan 
 <br>
 
 ### <samp>Progressie</samp>
-<br>
-
 Aan het einde van week 5 ben ik verdergegaan met de tweede visualisatie die ik wilde toevoegen, namelijk iets dat alle data gebruikt. Tot nu toe heb ik een bar chart die de data van een specifieke dag weergeeft. Maar ik kan ook iets zeggen over alle data in z’n geheel: hoeveel treinen er uitvallen of vertraging hebben. Hiervoor besloot ik een simpele pie chart te bouwen (wederom niet echt bepaald simpel).
 
 <br>
 <br>
 
-## <mark><samp> Week 6 **<sub><sup>:: D3 progressie</sup></sub>** </samp></mark>
+## <mark><samp> Week 6 **<sub><sup>:: Puntjes op de i</sup></sub>** </samp></mark>
 **<sub><sup>24 nov t/m 28 nov</sup></sub>**
 
 ### <samp>D3 Progressie</samp>
-<br>
-
 Deze week hadden we nog een paar dagen om het product af te maken. Met bloed, zweet en tranen (en een beetje AI) is het gelukt om de pie chart te animeren. Na veel gesleutel kwam ik er zelf niet helemaal uit, dus heb ik het even losgelaten en uiteindelijk met AI opgelost.
 
 Verder heb ik de tooltip uit de CodePen van Danny toegevoegd aan de bar chart. Op deze manier kun je de data van iedere individuele bar makkelijker aflezen. Ik heb de code voorzien van commentaar zodat ik in de toekomst nog begrijp hoe alles werkt. Hier en daar heb ik nog wat micro-animaties toegevoegd en natuurlijk de feedback uit week 5 toegepast.
@@ -305,8 +287,6 @@ Met trots presenteer ik een best wel volledig product: de Delay Finder!
 <br>
 
 ### <samp>Uitbereiding en verbeter punten</samp>
-<br>
-
 Er zijn hier en daar nog wat features die ik zou kunnen toevoegen om het project nog cooler te maken. Als eerste zou een logische uitbreiding zijn dat het select-element ook daadwerkelijk iets doet. Op dit moment verandert er niets wanneer je een andere rail route kiest. Dat is natuurlijk verwarrend. Vanaf het begin leek het me een tof idee om dit project niet alleen te bouwen voor de treinroute die ik zelf altijd neem, maar voor meerdere routes. Daar ben ik uiteindelijk niet aan toegekomen, D3 en Svelte leren was al een opgave op zich, dus dit heb ik laten liggen. Visueel is de interface er wel op ingericht, dus houd daar rekening mee.
 
 Hetzelfde geldt voor het kleine:
