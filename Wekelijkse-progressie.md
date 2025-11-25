@@ -298,7 +298,7 @@ Het was de bedoeling om dit getal te binden aan de hoeveelheid objecten in de ar
 Een ander verbeterpunt heeft te maken met het verzamelen van de data zelf. In de huidige visualisatie kun je geen onderscheid maken tussen een trein zonder vertraging en momenten waarop ik geen data heb opgehaald.
 
 <figure>
-    <img src="static/assets/project-example.png" width="500">
+    <img src="./static/assets/project-example.png" width="500">
     <figcaption>In dit voorbeeld lijkt het alsof er in de ochtend geen vertraging was</figcaption>
 </figure>
 
