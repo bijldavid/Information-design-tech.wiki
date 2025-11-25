@@ -297,10 +297,8 @@ Het was de bedoeling om dit getal te binden aan de hoeveelheid objecten in de ar
 
 Een ander verbeterpunt heeft te maken met het verzamelen van de data zelf. In de huidige visualisatie kun je geen onderscheid maken tussen een trein zonder vertraging en momenten waarop ik geen data heb opgehaald.
 
-<figure>
-<img alt="project-example" width="500" src="https://github.com/user-attachments/assets/6917dfde-34b3-4406-b6a3-d611befd4e0d" />
-    <figcaption>In dit voorbeeld lijkt het alsof er in de ochtend geen vertraging was</figcaption>
-</figure>
+<img alt="project-example" width="500" src="https://github.com/user-attachments/assets/6917dfde-34b3-4406-b6a3-d611befd4e0d" /> <br>
+In dit voorbeeld lijkt het alsof er in de ochtend geen vertraging was
 
 In werkelijkheid heb ik waarschijnlijk gewoon die ochtend niets gelogd. Dit geeft een vertekend beeld en maakt de data minder betrouwbaar.
 
