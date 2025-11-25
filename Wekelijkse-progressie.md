@@ -247,12 +247,10 @@ We naderen nu het einde! Deze week hebben we user tests uitgevoerd en waaruit we
 | User test 2 ||
 |----------|-------------|
 | Wat wil je testen? (onderzoeksvraag) | Je gebruikt mijn app: Begrijp je waar je terechtkomt? Wat wordt er van je verwacht? Begrijp je wat er gevisualiseerd wordt? |
-| Wie heeft de test uitgevoerd? | ... |
+| Wie heeft de test uitgevoerd? | Mats |
 | Hoe heb je het getest? (methode) | Thinking aloud / <mark>User trip **<sub><sup>(met scenario)</sup></sub>**</mark> |
-| Wat viel je op? (samenvatting van bevindingen) | Gebruiker 2 weet ook ongeveer waar de app over gaat. Hij vond de vormgeving mooi en snapt waar ik naartoe werk. |
-| Wat neem je mee? (conclusies) | De D3-visualisatie is veel te klein voor gebruiker 2. Hij stelt terecht: Het project draait om de datavisualisatie, dus geef de visualisatie meer ruimte zodat hij prominent in beeld is. |
-
-<br>
+| Wat viel je op? (samenvatting van bevindingen) | Mats weet ook ongeveer waar de app over gaat. Hij vond de vormgeving mooi en snapt waar ik naartoe werk. |
+| Wat neem je mee? (conclusies) | De D3-visualisatie is veel te klein vond Mats. Hij stelt terecht: Het project draait om de datavisualisatie, dus geef de visualisatie meer ruimte zodat hij prominent in beeld is. |
 
 Op de woensdag hebben wij code reviews uitgevoerd. Een medestudent bepaalde aan de hand van een beoordelingsformulier of ik voldoe aan de code standards (die de dag ervoor in de klas waren besproken). Hieruit kwam het volgende:
 
